@@ -1,0 +1,8 @@
+ultralytics
+huggingface_hub
+opencv-python
+streamlit
+pillow
+numpy
+pandas
+matplotlib
